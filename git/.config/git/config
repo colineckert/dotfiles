@@ -42,3 +42,7 @@
 [credential "https://gist.github.com"]
 	helper = 
 	helper = !/opt/homebrew/bin/gh auth git-credential
+
+# Machine-specific overrides (e.g. work email); never committed.
+[include]
+	path = ~/.config/git/config.local
