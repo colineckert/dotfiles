@@ -1,0 +1,5 @@
+.DS_Store
+*.local
+*.local.*
+karabiner/.config/karabiner/automatic_backups/
+nvim/.config/nvim/.nvimlog

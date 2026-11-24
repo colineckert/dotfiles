@@ -1,0 +1,44 @@
+; [include]
+; 	path = ~/.config/delta/themes/catppuccin.gitconfig
+[color]
+	ui = true
+[user]
+	name = Colin Eckert
+	email = colineckert10@gmail.com
+[pull]
+	ff = only
+	rebase = true
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[core]
+	pager = delta
+[interactive]
+	diffFilter = delta --color-only
+[delta]
+	line-numbers = true
+	syntax-theme = OneHalfDark
+	; syntax-theme = rose-pine-moon
+	; features = catppuccin-mocha
+	navigate = true
+[merge]
+	conflictstyle = diff3
+[diff]
+	colorMoved = default
+
+[http]
+	postBuffer = 157286400
+[init]
+	defaultBranch = main
+; [core]
+;     pager = hunk pager
+[credential "https://git.heroku.com"]
+	helper = !heroku git:credentials
+[credential "https://github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential

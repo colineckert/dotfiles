@@ -1,0 +1,238 @@
+{
+  "editor.rulers": [80, 120],
+  "editor.formatOnPaste": true,
+  "editor.formatOnSave": true,
+  "editor.minimap.enabled": false,
+  "editor.fontFamily": "MonoLisa, Dank Mono, Geist Mono, Monaspace Neon, JetBrains Mono",
+  "editor.fontLigatures": true,
+  // "editor.fontLigatures": "'ss01', 'ss02', 'ss03', 'ss04', 'ss05', 'ss06', 'ss07', 'ss08', 'calt', 'dlig'",
+  "editor.stickyScroll.enabled": true,
+  "editor.linkedEditing": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.multiCursorModifier": "ctrlCmd",
+  "editor.tabSize": 2,
+  "breadcrumbs.enabled": true,
+  "workbench.preferredDarkColorTheme": "Catppuccin Mocha",
+  "terminal.integrated.fontFamily": "MonoLisa, GeistMono NF",
+  "emmet.includeLanguages": {
+    "erb": "html",
+    "jsx": "html",
+    "javascript": "javascriptreact",
+  },
+  "emmet.syntaxProfiles": {
+    "javascript": "jsx",
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "type": "node",
+        "request": "launch",
+        "name": "Launch Local Node File",
+        "console": "integratedTerminal",
+        "program": "${file}",
+      },
+      {
+        "name": "Launch index.html",
+        "type": "chrome",
+        "request": "launch",
+        "file": "${workspaceFolder}/index.html",
+      },
+    ],
+  },
+  "terminal.integrated.defaultProfile.osx": "/bin/zsh (migrated)",
+  "terminal.integrated.profiles.osx": {
+    "/bin/zsh (migrated)": {
+      "path": "/bin/zsh",
+      "args": ["-l"],
+    },
+  },
+  "liveServer.settings.donotVerifyTags": true,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "gitlens.hovers.currentLine.over": "line",
+  "gitlens.currentLine.enabled": false,
+  "redhat.telemetry.enabled": true,
+  "security.workspace.trust.untrustedFiles": "open",
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "ActiveFileInStatusBar.fullpath": false,
+  "totalTypeScript.hideAllTips": false,
+  "totalTypeScript.hideBasicTips": false,
+  "editor.guides.bracketPairs": "active",
+  "totalTypeScript.hiddenTips": [
+    "variable-type-annotation",
+    "type-alias-declaration",
+    "optional-object-property",
+    "ts-object-type",
+    "basic-types",
+    "passing-generics-to-types",
+    "union-type",
+    "null-keyword",
+    "typing-function-parameters",
+    "undefined-keyword",
+    "typeof",
+    "array-type",
+    "interface-declaration",
+    "non-null-expression",
+    "function-return-type",
+    "as-const",
+    "any-type",
+    "literal-type",
+    "as-assertion",
+    "readonly-utility-type",
+    "returntype-utility-type",
+    "omit-utility-type",
+    "keyof",
+    "record-utility-type",
+    "type-alias-with-generics",
+  ],
+  "prettier.singleQuote": true,
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[go]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "golang.go",
+  },
+  "gopls": {
+    "staticcheck": true,
+  },
+  // "go.lintTool": "staticcheck",
+
+  // VIM
+  "vim.hlsearch": true,
+  "vim.smartRelativeLine": true,
+  "vim.leader": "<Space>",
+  "vim.normalModeKeyBindingsNonRecursive": [
+    {
+      "before": ["leader", "r", "n"],
+      "commands": ["editor.action.rename"],
+    },
+    {
+      "before": ["K"],
+      "commands": ["editor.action.showHover"],
+    },
+    {
+      "before": ["leader", "c", "a"],
+      "commands": ["editor.action.quickFix"],
+    },
+    {
+      "before": ["leader", "s", "f"],
+      "commands": ["workbench.action.quickOpen"],
+    },
+    {
+      "before": ["leader", "s", "w"],
+      "commands": ["workbench.action.quickTextSearch"],
+    },
+    {
+      "before": ["leader", "d"],
+      "commands": ["workbench.action.showErrorsWarnings"],
+    },
+    {
+      "before": ["leader", "p"],
+      "commands": ["editor.action.formatDocument"],
+    },
+    // markers
+    {
+      "before": ["<c-]>"],
+      "commands": ["editor.action.marker.next"],
+    },
+    {
+      "before": ["<c-[>"],
+      "commands": ["editor.action.marker.prev"],
+    },
+    // NAVIGATION
+    {
+      "before": ["H"],
+      "after": ["^"],
+    },
+    {
+      "before": ["L"],
+      "after": ["$"],
+    },
+    {
+      "before": ["<C-d>"],
+      "after": ["<C-d>", "z", "z"],
+    },
+    {
+      "before": ["<C-u>"],
+      "after": ["<C-u>", "z", "z"],
+    },
+    // splits
+    { "before": ["leader", "v"], "commands": [":vsplit"] },
+    { "before": ["leader", "h"], "commands": [":split"] },
+    // panes
+    {
+      "before": ["<C-h>"],
+      "commands": ["workbench.action.focusLeftGroup"],
+    },
+    {
+      "before": ["<C-j>"],
+      "commands": ["workbench.action.focusBelowGroup"],
+    },
+    {
+      "before": ["<C-k>"],
+      "commands": ["workbench.action.focusAboveGroup"],
+    },
+    {
+      "before": ["<C-l>"],
+      "commands": ["workbench.action.focusRightGroup"],
+    },
+    // FILE TREE
+    {
+      "before": ["leader", "n", "e"],
+      "commands": ["workbench.explorer.fileView.focus"],
+    },
+  ],
+  "vim.visualModeKeyBindings": [
+    // Stay in visual mode while indenting
+    { "before": ["<"], "commands": ["editor.action.outdentLines"] },
+    { "before": [">"], "commands": ["editor.action.indentLines"] },
+    // Move selected lines while staying in visual mode
+    { "before": ["J"], "commands": ["editor.action.moveLinesDownAction"] },
+    { "before": ["K"], "commands": ["editor.action.moveLinesUpAction"] },
+    // toggle comment selection
+    { "before": ["leader", "c"], "commands": ["editor.action.commentLine"] },
+  ],
+  "vs-kubernetes": {
+    "vscode-kubernetes.helm-path.mac": "/Users/colineckert/.vs-kubernetes/tools/helm/darwin-amd64/helm",
+    "vscode-kubernetes.minikube-path.mac": "/Users/colineckert/.vs-kubernetes/tools/minikube/darwin-amd64/minikube",
+    "vscode-kubernetes.helm-path-mac": "/Users/colineckert/.vs-kubernetes/tools/helm/darwin-amd64/helm",
+  },
+  "diffEditor.ignoreTrimWhitespace": false,
+  "projectManager.git.baseFolders": ["~/Developer"],
+  "projectManager.sortList": "Recent",
+  "prisma.showPrismaDataPlatformNotification": false,
+  "go.toolsManagement.autoUpdate": true,
+  "workbench.iconTheme": "material-icon-theme",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "typescript.tsserver.experimental.enableProjectDiagnostics": true,
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "terminal.integrated.suggest.enabled": true,
+  "chat.instructionsFilesLocations": {
+    ".github/instructions": true,
+    "/var/folders/nb/74cvsk_d0fb1qs7fkv8_b27w0000gn/T/postman-collections-post-response.instructions.md": true,
+    "/var/folders/nb/74cvsk_d0fb1qs7fkv8_b27w0000gn/T/postman-collections-pre-request.instructions.md": true,
+    "/var/folders/nb/74cvsk_d0fb1qs7fkv8_b27w0000gn/T/postman-folder-post-response.instructions.md": true,
+    "/var/folders/nb/74cvsk_d0fb1qs7fkv8_b27w0000gn/T/postman-folder-pre-request.instructions.md": true,
+    "/var/folders/nb/74cvsk_d0fb1qs7fkv8_b27w0000gn/T/postman-http-request-post-response.instructions.md": true,
+    "/var/folders/nb/74cvsk_d0fb1qs7fkv8_b27w0000gn/T/postman-http-request-pre-request.instructions.md": true,
+  },
+  "workbench.colorTheme": "One Dark Pro",
+  "chat.viewSessions.orientation": "stacked",
+  "claudeCode.preferredLocation": "panel",
+  "claudeCode.selectedModel": "default",
+  "githubPullRequests.pullBranch": "never",
+  "workbench.sideBar.location": "right",
+  "chat.disableAIFeatures": true,
+  "editor.fontSize": 13,
+}

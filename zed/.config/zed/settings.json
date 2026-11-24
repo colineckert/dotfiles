@@ -1,0 +1,98 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run the `open default settings` command
+// from the command palette or from `Zed` application menu.
+{
+  "disable_ai": true,
+  "cursor_blink": false,
+  "diff_view_style": "split",
+  "tab_size": 2,
+  "cli_default_open_behavior": "new_window",
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry",
+    },
+  },
+  "outline_panel": {
+    "dock": "right",
+  },
+  "collaboration_panel": {
+    "dock": "right",
+  },
+  "git_panel": {
+    "tree_view": true,
+    "dock": "right",
+  },
+  "show_edit_predictions": true,
+  "edit_predictions": {
+    "provider": "copilot",
+    "mode": "eager",
+    "copilot": {
+      "proxy": null,
+      "proxy_no_verify": null,
+    },
+    "enabled_in_text_threads": false,
+  },
+  "icon_theme": "Colored Zed Icons Theme Dark",
+  "agent": {
+    "dock": "left",
+    "default_profile": "write",
+    "default_model": {
+      "provider": "copilot_chat",
+      "model": "gpt-5-mini",
+    },
+  },
+  "languages": {
+    "TypeScript": {
+      "show_copilot_suggestions": true,
+    },
+    "Go": {
+      "always_treat_brackets_as_autoclosed": true,
+    },
+  },
+  "base_keymap": "VSCode",
+  "theme": "Rosé Pine Moon",
+  "vim_mode": true,
+  "ui_font_size": 14,
+  "buffer_font_size": 13,
+  "buffer_font_family": "MonoLisa",
+  "ui_font_family": "MonoLisa",
+  "relative_line_numbers": "enabled",
+  // "tab_bar": {
+  //   "show": false,
+  //   "show_nav_history_buttons": false,
+  // },
+  "tabs": {
+    "close_position": "right",
+    "file_icons": true,
+    "git_status": true,
+  },
+  "scrollbar": {
+    "show": "never",
+  },
+  "project_panel": {
+    "dock": "right",
+  },
+  "experimental.theme_overrides": {
+    "syntax": {
+      "comment": {
+        "font_style": "italic",
+      },
+      // "keyword": {
+      //   "font_style": "italic"
+      // }
+    },
+  },
+  // "inlay_hints": {
+  //   "enabled": true,
+  //   "show_type_hints": true,
+  //   "show_parameter_hints": true,
+  //   "show_other_hints": true,
+  //   "edit_debounce_ms": 700,
+  //   "scroll_debounce_ms": 50
+  // }
+}
