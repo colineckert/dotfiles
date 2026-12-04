@@ -18,8 +18,8 @@ local function navigate(direction)
 	end
 	local window = vim.api.nvim_get_current_win()
 	vim.cmd.wincmd(direction.wincmd)
-	if vim.api.nvim_get_current_win() == window and vim.env.REX_SESSION then
-		vim.system({ "rex", "focus", "-s", vim.env.REX_SESSION, direction.rex })
+	if vim.api.nvim_get_current_win() == window and vim.env.REX_BLOCK then
+		vim.system({ "rex", "focus", "-s", vim.env.REX_BLOCK, direction.rex })
 	end
 end
 
