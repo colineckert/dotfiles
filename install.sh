@@ -54,6 +54,7 @@ for dir in "$DOTFILES"/*/; do
 done
 
 bat cache --build >/dev/null
+mise install
 
 [ -f "$HOME/.config/git/config.local" ] || echo "Tip: put this machine's git identity in ~/.config/git/config.local"
 echo "Done. Open a new shell, then press prefix + I in tmux to install plugins."

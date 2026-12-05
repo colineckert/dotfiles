@@ -24,6 +24,6 @@
     }
   },
   "tui": "fullscreen",
-  "theme": "dark-ansi",
+  "theme": "auto",
   "agentPushNotifEnabled": true
 }
