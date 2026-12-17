@@ -1,3 +1,21 @@
+require("tokyonight").setup({
+	style = "night",
+	transparent = false,
+	terminal_colors = true,
+	dim_inactive = false,
+	styles = {
+		comments = { italic = true },
+		keywords = { italic = false },
+		functions = {},
+		variables = {},
+		sidebars = "dark",
+		floats = "dark",
+	},
+	on_highlights = function(hl, c)
+		hl["@keyword.conditional"] = { fg = c.magenta, italic = true }
+	end,
+})
+
 require("rose-pine").setup({
 	variant = "auto",
 	dark_variant = "moon",
@@ -11,7 +29,7 @@ require("rose-pine").setup({
 	styles = {
 		bold = true,
 		italic = false,
-		transparency = true, -- terminal bg shows through (set terminal bg to #111111)
+		transparency = false,
 	},
 	highlight_groups = {
 		Comment = { italic = true },

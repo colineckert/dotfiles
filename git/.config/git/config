@@ -1,3 +1,5 @@
+[include]
+	path = ~/.config/delta/themes/tokyonight_night.gitconfig
 ; [include]
 ; 	path = ~/.config/delta/themes/catppuccin.gitconfig
 [color]
@@ -19,8 +21,7 @@
 	diffFilter = delta --color-only
 [delta]
 	line-numbers = true
-	syntax-theme = OneHalfDark
-	; syntax-theme = rose-pine-moon
+	syntax-theme = tokyonight_night
 	; features = catppuccin-mocha
 	navigate = true
 [merge]

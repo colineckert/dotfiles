@@ -1,16 +1,17 @@
 -- Color scheme
 -- Usage:
---   ColorMyPencils()                       -> rose-pine (transparent; terminal bg shows through)
+--   ColorMyPencils()                       -> tokyonight-night (solid #1a1b26 background)
+--   ColorMyPencils("rose-pine-moon")       -> rose-pine moon
 --   ColorMyPencils("vague")                -> vague with its own background
 --   ColorMyPencils("vague", "none")        -> force a transparent background
 --   :Pencils vague #0f0f10                 -> same thing from the cmdline, no quotes needed
 function ColorMyPencils(color, bg)
-	vim.cmd.colorscheme(color or "rose-pine")
+	vim.cmd.colorscheme(color or "tokyonight-night")
 
-	if bg then
-		vim.api.nvim_set_hl(0, "Normal", { bg = bg })
-		vim.api.nvim_set_hl(0, "NormalFloat", { bg = bg })
-	end
+	-- if bg then
+	-- 	vim.api.nvim_set_hl(0, "Normal", { bg = bg })
+	-- 	vim.api.nvim_set_hl(0, "NormalFloat", { bg = bg })
+	-- end
 end
 
 vim.api.nvim_create_user_command("Pencils", function(opts)

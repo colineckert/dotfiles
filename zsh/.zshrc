@@ -22,11 +22,12 @@ plugins=(git vscode zsh-autosuggestions zsh-syntax-highlighting web-search vi-mo
 source $ZSH/oh-my-zsh.sh
 
 export FZF_DEFAULT_OPTS="
-	--color=fg:#908caa,bg:#0D0C10,hl:#ea9a97
-	--color=fg+:#e0def4,bg+:#393552,hl+:#ea9a97
-	--color=border:#44415a,header:#3e8fb0,gutter:#0D0C10
-	--color=spinner:#f6c177,info:#9ccfd8
-	--color=pointer:#c4a7e7,marker:#eb6f92,prompt:#908caa"
+	--color=fg:#c0caf5,bg:#16161e,hl:#2ac3de
+	--color=fg+:#c0caf5,bg+:#283457,hl+:#2ac3de
+	--color=border:#27a1b9,header:#ff9e64,gutter:#16161e
+	--color=spinner:#ff007c,info:#545c7e,separator:#ff9e64
+	--color=pointer:#ff007c,marker:#ff007c,prompt:#2ac3de
+	--color=query:#c0caf5:regular,scrollbar:#27a1b9"
 
 [ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
 

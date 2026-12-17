@@ -17,6 +17,7 @@ vim.api.nvim_create_autocmd("PackChanged", {
 
 vim.pack.add({
 	-- Colorschemes
+	gh("folke/tokyonight.nvim"),
 	gh("rose-pine/neovim", { name = "rose-pine" }),
 	gh("catppuccin/nvim", { name = "catppuccin" }),
 	gh("vague-theme/vague.nvim"),
